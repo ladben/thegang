@@ -1,0 +1,7 @@
+[context.production.environment]
+  VITE_APP_TITLE = "The Gang"
+  VITE_APP_FAVICON = "/favicon.svg"
+
+[context.branch-deploy.environment]
+  VITE_APP_TITLE = "[UAT] The Gang"
+  VITE_APP_FAVICON = "/favicon-uat.svg"
