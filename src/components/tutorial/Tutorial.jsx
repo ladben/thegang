@@ -4,6 +4,7 @@ import { appRoutes } from "../../constants/appRoutes";
 import EmbelishedBorderLayout from "../EmbelishedBorderLayout/EmbelishedBorderLayout";
 import { useLanguage } from "../../context/LanguageContext";
 import MainSteps from "./MainSteps/MainSteps";
+import Sequence from './Sequence/Sequence';
 
 
 const Tutorial = () => {
@@ -15,7 +16,7 @@ const Tutorial = () => {
     return (
         <EmbelishedBorderLayout className="tutorial-wrapper" returnLink={{linkText: translate('back_to_homepage'), linkTarget: appRoutes.HOMEPAGE}}>
             <div className='tutorial-content'>
-                <div style={{color: 'white', flex: '1'}}>MAIN STUFF</div>
+                <Sequence activeStep={mainProgress} />
                 <MainSteps mainProgress={mainProgress} setMainProgress={setMainProgress} mainProgressMap={mainProgressMap} />
             </div>
         </EmbelishedBorderLayout>
