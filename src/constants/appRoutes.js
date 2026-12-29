@@ -1,3 +1,5 @@
 export const appRoutes = {
-  GAME_ROUTE: '/game',
+  HOMEPAGE: '/',
+  GAME: '/game',
+  TUTORIAL: '/tutorial',
 };

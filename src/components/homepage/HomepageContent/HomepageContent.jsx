@@ -17,7 +17,7 @@ const HomepageContent = ({ isAnimating, isAnimated }) => {
   const navigate = useNavigate();
   const [isHandRankingOpen, setIsHandRankingOpen] = useState(false);
 
-  const { GAME_ROUTE } = appRoutes;
+  const { GAME, TUTORIAL } = appRoutes;
 
   return (
     <div className='homepage-content'>
@@ -52,13 +52,16 @@ const HomepageContent = ({ isAnimating, isAnimated }) => {
             if (game.round === 0) {
               advanceRound();
             }
-            navigate(GAME_ROUTE);
+            navigate(GAME);
           }}
         />
         <Button 
           type={buttonConstants.TYPE.AMBER}
           icon={buttonConstants.ICON.HOW_TO}
           style={{ aspectRatio: '1' }}
+          clickHandler={() => {
+            navigate(TUTORIAL);
+          }}
           gradient
         />
       </div>

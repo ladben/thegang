@@ -3,6 +3,7 @@ export const translations = {
     loading: 'Loading...',
     start_game: 'Start Game',
     continue_game: 'Continue Game',
+    back_to_homepage: 'Back to Homepage',
     vault_active: 'Round {{number}} • active',
     gameControlButton: {
       defeat: 'Defeat',
@@ -22,11 +23,17 @@ export const translations = {
       goldbars: 'Gold Bars',
       start_new_heist: 'Start New Heist',
     },
+    tutorial: {
+      handrankings: 'Hand Rankings',
+      order: 'Order',
+      gameplay: 'Gameplay',
+    },
   },
   'hu-HU': {
     loading: 'Folyamatban...',
     start_game: 'Játék indítása',
     continue_game: 'Játék folytatása',
+    back_to_homepage: 'Vissza a főoldalra',
     vault_active: '{{number}}. kör • aktív',
     gameControlButton: {
       defeat: 'Vereség',
@@ -45,6 +52,11 @@ export const translations = {
       alarms: 'Riasztók',
       goldbars: 'Aranyrudak',
       start_new_heist: 'Kezdj új rablást',
+    },
+    tutorial: {
+      handrankings: 'Kézértékek',
+      order: 'Rangsor',
+      gameplay: 'Játék',
     },
   },
 };

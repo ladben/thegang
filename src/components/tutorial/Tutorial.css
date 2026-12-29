@@ -1,0 +1,12 @@
+.tutorial-wrapper {
+    height: 100%;
+    padding: 12px;
+    position: relative;
+}
+
+.tutorial-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

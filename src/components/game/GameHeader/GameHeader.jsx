@@ -3,6 +3,7 @@ import Button from '../../Button/Button';
 import { useNavigate } from 'react-router-dom';
 import { useLanguage } from '../../../context/LanguageContext';
 import { useGame } from '../../../context/GameContext';
+import { appRoutes } from '../../../constants/appRoutes';
 
 import './GameHeader.css';
 
@@ -27,7 +28,7 @@ const GameHeader = ({ toggleHandRanking }) => {
       <h1>{translate('vault_active', { number: game.round })}</h1>
       <Button
         clickHandler={() => {
-          navigate('/');
+          navigate(appRoutes.HOMEPAGE);
           clean(200);
         }}
         type={buttonConstants.TYPE.RED}
