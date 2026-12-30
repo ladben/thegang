@@ -1,0 +1,51 @@
+.step-content {
+  flex: 1;
+  min-height: 0;
+  color: var(--color-zinc-100);
+  font-weight: 500;
+  padding: 0 12px;
+}
+
+.step-content b {
+  font-weight: 500;
+  color: var(--color-golden);
+}
+
+.step-content .scroll-container {
+  height: 100%;
+}
+
+.scrollable-step-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  height: 100%;
+}
+
+.step-title {
+  margin-top: 32px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-golden);
+  text-align: center;
+}
+
+.step-description {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.step-description .svg-wrapper {
+  width: 100%;
+}
+
+.step-description b {
+  font-weight: 700;
+}
+
+.step-description[centered] {
+  flex: 1;
+  min-height: 0;
+  justify-content: center;
+}

@@ -1,0 +1,96 @@
+.combination-item {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  border: 1px solid var(--color-zinc-900);
+  overflow: hidden;
+}
+
+.combination-item[active] {
+  border-color: var(--color-golden);
+}
+
+.combination-name {
+  background: var(--color-button-gray-o80);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.5rem 1rem;
+  min-height: 50px;
+  color: var(--color-zinc-100);
+  border-bottom: 1px solid transparent;
+}
+
+.combination-item[active] .combination-name {
+  color: var(--color-golden-200);
+  background-color: var(--color-zinc-100-o05);
+}
+
+.combination-item[opened] .combination-name {
+  border-bottom: 1px solid var(--color-zinc-100-o05);
+}
+
+.combination-rank {
+  position: relative;
+}
+
+.combination-rank p {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-zinc-300);
+}
+
+.combination-item[active] .combination-rank p {
+  color: var(--color-dark);
+}
+
+.combination-title {
+  flex: 1;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.combination-arrow {
+  width: 24px;
+  aspect-ratio: 1;
+  background-color: var(--color-zinc-100);
+  mask-image: url('../../../../../../../assets/icons/chevron_mask.svg');
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  transition: transform 0.2s ease-out;
+}
+
+.combination-item[active] .combination-arrow {
+  background-color: var(--color-golden);
+}
+
+.combination-item[closed] .combination-arrow {
+  transform: rotate(-180deg);
+}
+
+.combination-description {
+  display: grid;
+  grid-template-rows: 0fr;
+  background-color: var(--color-zinc-100-o05);
+  color: var(--color-zinc-300);
+  transition: grid-template-rows 300ms ease-out;
+}
+
+.combination-item[opened] .combination-description {
+  grid-template-rows: 1fr;
+}
+
+.combination-description p {
+  overflow: hidden;
+  padding: 0 1rem;
+  transition: padding 300ms ease-out;
+}
+
+.combination-item[opened] .combination-description p {
+  padding: 1rem;
+}

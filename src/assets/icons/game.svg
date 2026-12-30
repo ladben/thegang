@@ -1,0 +1,25 @@
+<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_193_1527)">
+<circle cx="13.999" cy="14" r="9.56" stroke-width="0.88" stroke="#78350F"/>
+<circle cx="13.999" cy="13.9999" r="5.56" stroke-width="0.88" stroke="#78350F"/>
+<rect x="15.2153" y="4.56787" width="0.88" height="4" transform="rotate(10 15.2153 4.56787)" fill="#78350F"/>
+<rect x="21.5286" y="8.19055" width="0.88" height="4" transform="rotate(55 21.5286 8.19055)" fill="#78350F"/>
+<rect x="23.4309" y="15.2163" width="0.88" height="4" transform="rotate(100 23.4309 15.2163)" fill="#78350F"/>
+<rect x="19.8083" y="21.5295" width="0.88" height="4" transform="rotate(145 19.8083 21.5295)" fill="#78350F"/>
+<rect x="12.7827" y="23.432" width="0.88" height="4" transform="rotate(-170 12.7827 23.432)" fill="#78350F"/>
+<rect x="6.46948" y="19.8093" width="0.88" height="4" transform="rotate(-125 6.46948 19.8093)" fill="#78350F"/>
+<rect x="4.56714" y="12.7837" width="0.88" height="4" transform="rotate(-80 4.56714 12.7837)" fill="#78350F"/>
+<rect x="8.1897" y="6.47034" width="0.88" height="4" transform="rotate(-35 8.1897 6.47034)" fill="#78350F"/>
+</g>
+<g clip-path="url(#clip1_193_1527)">
+<path d="M14.5045 11.1379C14.21 11.7285 13.1036 12.6044 11.9089 13.4409C10.66 14.3154 10.9453 15.9365 12.284 16.1725C12.9303 16.2865 13.3518 15.9205 13.5283 15.5946C13.3993 15.9884 12.9717 16.389 12.5583 16.5065C12.4076 16.5513 12.4565 16.6789 12.6181 16.7074L14.3723 17.0167C14.5338 17.0452 14.6234 16.942 14.4972 16.8483C14.1489 16.5965 13.8841 16.0739 13.8976 15.6598C13.9519 16.0263 14.2229 16.5144 14.8691 16.6283C16.2079 16.8644 17.0304 15.4387 16.1559 14.1897C15.3194 12.9951 14.5793 11.7936 14.5045 11.1379Z" fill="#78350F"/>
+</g>
+<defs>
+<clipPath id="clip0_193_1527">
+<rect width="20" height="20" fill="white" transform="translate(5.88745 2.41541) rotate(10)"/>
+</clipPath>
+<clipPath id="clip1_193_1527">
+<rect width="6" height="6" fill="white" transform="translate(11.5664 10.5247) rotate(10)"/>
+</clipPath>
+</defs>
+</svg>

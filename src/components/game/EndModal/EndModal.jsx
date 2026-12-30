@@ -4,6 +4,7 @@ import { useGame } from '../../../context/GameContext';
 import { useNavigate } from 'react-router-dom';
 import GoldIcon from '../../../assets/icons/gold.svg?react';
 import AlarmIcon from '../../../assets/icons/alarm.svg?react';
+import {appRoutes} from '../../../constants/appRoutes';
 
 import './EndModal.css';
 
@@ -71,7 +72,7 @@ const EndModal = ({ result }) => {
             <div
               className='endmodal-continue-game-button'
               onClick={() => {
-                navigate('/');
+                navigate(appRoutes.HOMEPAGE);
                 clean(200);
               }}
             >

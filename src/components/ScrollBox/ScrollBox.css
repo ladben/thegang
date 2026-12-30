@@ -82,3 +82,10 @@
 .scroll-container[scroll-color='red']::-webkit-scrollbar-thumb {
   background-color: var(--color-red-500-o60);
 }
+
+.scroll-container[scroll-color='golden']::-webkit-scrollbar {
+  background-color: var(--color-golden-200);
+}
+.scroll-container[scroll-color='golden']::-webkit-scrollbar-thumb {
+  background-color: var(--color-golden);
+}

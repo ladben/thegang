@@ -2,17 +2,19 @@ import { buttonConstants } from '../../constants/buttonConstants';
 import XIcon from '../../assets/icons/x_icon.svg?react';
 import CardsIcon from '../../assets/icons/cards.svg?react';
 import TrashIcon from '../../assets/icons/trash.svg?react';
+import HowToIcon from '../../assets/icons/how-to.svg?react';
 
 import './Button.css';
 
 const { ICON, LAYOUT } = buttonConstants;
 const { ICON_TEXT, TEXT_ICON } = LAYOUT;
-const { XICON, CARDS, TRASH } = ICON;
+const { XICON, CARDS, TRASH, HOW_TO } = ICON;
 
 const ICONS = {
   [XICON]: XIcon,
   [CARDS]: CardsIcon,
   [TRASH]: TrashIcon,
+  [HOW_TO]: HowToIcon,
 };
 
 const Button = ({
