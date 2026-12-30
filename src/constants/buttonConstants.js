@@ -9,6 +9,7 @@ export const buttonConstants = {
     CARDS: 'cards',
     XICON: 'x_icon',
     TRASH: 'trash',
+    HOW_TO: 'how_to',
   },
   LAYOUT: {
     ICON_TEXT: 'icon_text',

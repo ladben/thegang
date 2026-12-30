@@ -1,9 +1,11 @@
+import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useLanguage } from '../../../context/LanguageContext';
 import { useGame } from '../../../context/GameContext';
 import LanguagePicker from './LanguagePicker/LanguagePicker';
 import { appRoutes } from '../../../constants/appRoutes';
 import Button from '../../Button/Button';
+import HandRankingModal from '../../game/HandRankingModal/HandRankingModal';
 import { buttonConstants } from '../../../constants/buttonConstants';
 
 import './HomepageContent.css';
@@ -13,8 +15,9 @@ const HomepageContent = ({ isAnimating, isAnimated }) => {
   const { translate } = useLanguage();
   const { game, advanceRound } = useGame();
   const navigate = useNavigate();
+  const [isHandRankingOpen, setIsHandRankingOpen] = useState(false);
 
-  const { GAME_ROUTE } = appRoutes;
+  const { GAME, TUTORIAL } = appRoutes;
 
   return (
     <div className='homepage-content'>
@@ -31,6 +34,13 @@ const HomepageContent = ({ isAnimating, isAnimated }) => {
       </div>
       <LanguagePicker />
       <div className='game-buttons'>
+        <Button 
+          type={buttonConstants.TYPE.AMBER}
+          icon={buttonConstants.ICON.CARDS}
+          style={{ aspectRatio: '1' }}
+          gradient
+          clickHandler={() => setIsHandRankingOpen((prev) => !prev)}
+        />
         <Button
           type={buttonConstants.TYPE.GOLD}
           text={
@@ -42,24 +52,23 @@ const HomepageContent = ({ isAnimating, isAnimated }) => {
             if (game.round === 0) {
               advanceRound();
             }
-            navigate(GAME_ROUTE);
+            navigate(GAME);
           }}
         />
+        <Button 
+          type={buttonConstants.TYPE.AMBER}
+          icon={buttonConstants.ICON.HOW_TO}
+          style={{ aspectRatio: '1' }}
+          clickHandler={() => {
+            navigate(TUTORIAL);
+          }}
+          gradient
+        />
       </div>
-      {/* <div
-        onClick={() => {
-          if (game.round === 0) {
-            advanceRound();
-          }
-          navigate(GAME_ROUTE);
-        }}
-        className='game-buttons'
-      >
-        {!isAnimating &&
-          !isAnimated &&
-          translate(game.round === 0 ? 'start_game' : 'continue_game')}
-        {(isAnimating || isAnimated) && translate('loading')}
-      </div> */}
+      <HandRankingModal
+        isOpen={isHandRankingOpen}
+        toggleHandRanking={setIsHandRankingOpen}
+      />
     </div>
   );
 };

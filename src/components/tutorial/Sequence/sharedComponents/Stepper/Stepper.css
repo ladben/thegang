@@ -1,0 +1,41 @@
+.stepper-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.stepper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 110px;
+}
+
+.stepper button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.stepper button[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.stepper button .svg-wrapper {
+  width: 30px;
+  aspect-ratio: 1;
+}
+
+.stepper button .svg-wrapper svg {
+  width: 100%;
+  height: 100%;
+}
+
+.stepper p {
+  flex: 1;
+  text-align: center;
+  color: var(--color-golden);
+}

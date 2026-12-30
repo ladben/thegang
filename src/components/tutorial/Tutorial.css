@@ -1,0 +1,16 @@
+.tutorial-wrapper {
+  height: 100%;
+  padding: 12px;
+  position: relative;
+}
+
+.tutorial-content {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(50% 50% at 50% 50%, #262626 0%, #111111 100%);
+}

@@ -1,0 +1,79 @@
+.card {
+  position: relative;
+  transform-origin: center bottom;
+  width: 24px;
+  height: 38px;
+}
+
+.card-face {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+  border-radius: 2px;
+  background-color: var(--color-zinc-100);
+  color: var(--color-dark);
+  font-size: 16px;
+  font-weight: 900;
+}
+
+.card-face[data-suit='h'] {
+  color: var(--color-red-900);
+}
+
+.card-face[data-suit='d'] {
+  color: var(--color-amber-600);
+}
+
+.card-face[data-suit='s'] {
+  color: var(--color-dark);
+}
+
+.card-face[data-suit='c'] {
+  color: var(--color-zinc-500);
+}
+
+.card-rank {
+  width: 24px;
+  height: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-suit,
+.card-suit .svg-wrapper {
+  width: 12px;
+  height: 12px;
+}
+
+.card-back {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: var(--color-amber-600);
+  border-radius: 2px;
+}
+
+.card-back::before {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(50% 50% at 50% 50%, #ac2022 0%, #82181a 100%);
+  border-radius: 1px;
+}
+
+.card-back::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.2;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 20 34' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.625' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  background-size: 100% 100%;
+}

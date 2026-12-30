@@ -1,0 +1,16 @@
+.card-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-row.justify {
+  justify-content: space-between;
+}
+
+.card-row-separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
