@@ -1,10 +1,10 @@
 import HandRankingSequence from './HandRankingSequence/HandRankingSequence';
 import './Sequence.css';
 
-const Sequence = ({ activeStep }) => {
+const Sequence = ({ mainProgress, setMainProgress }) => {
     return (
         <div className="tutorial-sequence">
-            {activeStep === 0 && <HandRankingSequence />}
+            {mainProgress === 0 && <HandRankingSequence />}
         </div>
     );
 }
