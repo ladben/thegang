@@ -1,8 +1,8 @@
 export const translations = {
   'en-EN': {
-    loading: 'Loading...',
-    start_game: 'Start Game',
-    continue_game: 'Continue Game',
+    loading: 'Loading',
+    start_game: 'Start',
+    continue_game: 'Continue',
     back_to_homepage: 'Back to Homepage',
     vault_active: 'Round {{number}} • active',
     gameControlButton: {
@@ -30,9 +30,9 @@ export const translations = {
     },
   },
   'hu-HU': {
-    loading: 'Folyamatban...',
-    start_game: 'Játék indítása',
-    continue_game: 'Játék folytatása',
+    loading: 'Folyamatban',
+    start_game: 'Játék',
+    continue_game: 'Folytatás',
     back_to_homepage: 'Vissza a főoldalra',
     vault_active: '{{number}}. kör • aktív',
     gameControlButton: {
