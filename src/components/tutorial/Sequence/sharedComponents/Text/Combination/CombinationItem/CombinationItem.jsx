@@ -22,7 +22,7 @@ const CombinationItem = ({
 
       return index;
     });
-    setOverrideConfig(gameBoardOverride);
+    setOverrideConfig?.(gameBoardOverride);
   };
 
   return (

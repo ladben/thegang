@@ -700,6 +700,122 @@ export const tutorial = {
         },
       ],
     },
+    gameplayStep: {
+      0: [
+        {
+          type: 'description',
+          align: 'center',
+          content: [
+            '<b>The Gang</b> is a cooperative card game where you work together to <b>correctly rank your hands</b> without verbally revealing what you hold.',
+          ],
+        },
+      ],
+      1: [
+        {
+          type: 'title',
+          content: 'Objective',
+        },
+        {
+          type: 'description',
+          content: [
+            'Complete five successful heists before getting caught three times.',
+            'GRAPHIC_ALARMS_AND_GOLDBARS',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'A heist is <b>successful</b> if, at the end, every player has the <b>numbered chip matching</b> the true strength of their hand (1 for the weakest, and the highest number for the strongest).',
+          ],
+        },
+      ],
+      2: [
+        {
+          type: 'title',
+          content: 'Gameplay',
+        },
+        {
+          type: 'description',
+          content: [
+            'Players take and swap numbered chips over <b>4 consecutive phases,</b> while community cards are gradually revealed on the table.',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            '<b>Phase 1: Preflop</b><br/>Everyone receives their 2 hole cards. The white chips are in play.',
+            '<b>Phase 2: Flop</b><br/>The first 3 community cards are revealed. The yellow chips are in play.',
+            '<b>Phase 3: Turn</b><br/>The fourth community card is revealed. The orange chips are in play.',
+            '<b>Phase 4: River</b><br/>The fifth community card is revealed. The red chips are in play.',
+          ],
+        },
+      ],
+      3: [
+        {
+          type: 'title',
+          content: 'Moving the chips',
+        },
+        {
+          type: 'description',
+          content: [
+            'In each phase, <b>only the chips of the current color can be moved,</b> and there is <b>no turn order:</b> everyone acts simultaneously in real time.',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'However, moving the chips is subject to the following rules:',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            '<b>Taking only:</b> You may take a chip from the center or from in front of another player at any time. If someone takes your chip, you cannot stop them, though you can take it back at any time during the phase.',
+            '<b>No passing:</b> You may return your own chip to the center, but you cannot place it in front of another player.',
+            'Once everyone has a chip and no one wants to swap anymore, move on to the next phase (or to the showdown after the final phase).',
+          ],
+        },
+      ],
+      4: [
+        {
+          type: 'title',
+          content: 'Showdown',
+        },
+        {
+          type: 'description',
+          content: [
+            'At the end of Phase 4 (River), once everyone has a red chip and no one wants to take another, proceed to the showdown.',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'Reveal your cards one by one in <b>ascending order of the red chips.</b>',
+            'The heist is successful if you got the ranking right; otherwise, you get caught.',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'However, <b>not every heist is equally difficult:</b> after a successful heist, a <b>challenge card</b> makes the next round harder; after getting caught, a <b>specialist card</b> helps you out.',
+            'Challenge and specialist cards add <b>extra rules</b> to the game, but their effects last for <b>only one round</b> (the next card overrides the previous one).',
+          ],
+        },
+      ],
+      5: [
+        {
+          type: 'title',
+          content: 'End of the game',
+        },
+        {
+          type: 'description',
+          content: [
+            'You win the game if you manage to complete 5 heists before getting caught three times.',
+            'GRAPHIC_ALARMS_AND_GOLDBARS',
+          ],
+        },
+      ],
+    },
   },
   'hu-HU': {
     handRankingStep: {
@@ -1398,6 +1514,122 @@ export const tutorial = {
           content: [
             'Ha a legjobb 5-5 lap pontosan megegyezik, akkor a két kéz egyenrangú.',
             'Ebben az esetben a játékosok osztoznak az adott helyezésen.',
+          ],
+        },
+      ],
+    },
+    gameplayStep: {
+      0: [
+        {
+          type: 'description',
+          align: 'center',
+          content: [
+            'A <b>The Gang</b> egy kooperatív társasjáték, ahol egymással összefogva kell <b>pontosan megtippelnetek</b> a kezeitek erősségi sorrendjét anélkül, hogy szavakkal elárulnátok, mi van a kezetekben.',
+          ],
+        },
+      ],
+      1: [
+        {
+          type: 'title',
+          content: 'A játék célja',
+        },
+        {
+          type: 'description',
+          content: [
+            'Hajtsatok végre öt sikeres rablást, mielőtt háromszor lebuknátok.',
+            'GRAPHIC_ALARMS_AND_GOLDBARS',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'Egy rablás <b>akkor sikeres,</b> ha a végén minden játékosnál a keze valódi erősségének <b>megfelelő sorszámú zseton</b> van (1-es a leggyengébbnél, a legmagasabb szám pedig a legerősebbnél).',
+          ],
+        },
+      ],
+      2: [
+        {
+          type: 'title',
+          content: 'A játék menete',
+        },
+        {
+          type: 'description',
+          content: [
+            'A játékosok számozott zsetonokat húznak és cserélgetnek <b>4 egymást követő fázisban,</b> miközben az asztalra fokozatosan kerülnek fel a közös lapok',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            '<b>1. fázis: Preflop</b><br/>Mindenki megkapja a 2 saját lapját. A fehér zsetonok mozognak.',
+            '<b>2. fázis: Flop</b><br/>Felkerül a 3 közös lap. A sárga zsetonok mozognak.',
+            '<b>3. fázis: Turn</b><br/>Felkerül a negyedik közös lap. A narancssárga zsetonok mozognak.',
+            '<b>4. fázis: River</b><br/>Felkerül az ötödik közös lap. A piros zsetonok mozognak.',
+          ],
+        },
+      ],
+      3: [
+        {
+          type: 'title',
+          content: 'A zsetonok mozgatása',
+        },
+        {
+          type: 'description',
+          content: [
+            'Minden fázisban <b>csak az aktuális színű zsetonok mozognak,</b> és <b>nincs körsorrend</b>: minden játékos egyszerre, valós időben cselekszik.',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'A zsetonok mozgatása azonban az alábbi szabályokhoz van kötve:',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            '<b>Csak elvenni szabad:</b> Középről vagy más elől bármikor elvehetsz zsetont. Ha tőled vesznek el egyet, nem akadályozhatod meg, de a fázison belül bármikor visszaveheted.',
+            '<b>Átadni tilos:</b> A saját zsetonodat visszateheted középre, de más játékos elé nem rakhatod.',
+            'Ha mindenkinél van zseton, és már senki nem akar tovább cserélni, jöhet a következő fázis (vagy az utolsó fázis után a kiértékelés).',
+          ],
+        },
+      ],
+      4: [
+        {
+          type: 'title',
+          content: 'Kiértékelés',
+        },
+        {
+          type: 'description',
+          content: [
+            'Amikor a 4. fázis (River) végén mindenkinél van egy piros zseton, és már senki nem akar újat elvenni, akkor jöhet a kiértékelés.',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'A <b>piros zsetonok növekvő sorrendjében</b> egyesével fedjétek fel a lapjaitokat.',
+            'A rablás sikeres, ha helyesen állítottátok fel a sorrendet, ellenkező esetben lebuktok.',
+          ],
+        },
+        {
+          type: 'description',
+          content: [
+            'Azonban <b>nem minden rablás ugyanolyan nehéz:</b> sikeres rablás után egy <b>kihívás kártya</b> nehezíti, lebukás után pedig egy <b>specialista kártya</b> segíti a következő kört.',
+            'A kihívás és specialista kártyák <b>extra szabályokat hoznak</b> a játékba, ám hatásuk <b>csak egy körig</b> érvényes (A következő kártya felülírja az előzőt).',
+          ],
+        },
+      ],
+      5: [
+        {
+          type: 'title',
+          content: 'A játék vége',
+        },
+        {
+          type: 'description',
+          content: [
+            'A játékot megnyeritek, ha sikerül 5 rablást teljesíteni, mielőtt háromszor lebuknátok.',
+            'GRAPHIC_ALARMS_AND_GOLDBARS',
           ],
         },
       ],

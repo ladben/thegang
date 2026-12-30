@@ -22,10 +22,22 @@
   height: 100%;
 }
 
+.step-title {
+  margin-top: 32px;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-golden);
+  text-align: center;
+}
+
 .step-description {
   display: flex;
   flex-direction: column;
   gap: 12px;
+}
+
+.step-description .svg-wrapper {
+  width: 100%;
 }
 
 .step-description b {

@@ -2,6 +2,7 @@ import { Fragment } from 'react';
 import './Text.css';
 import ScrollBox from '../../../../ScrollBox/ScrollBox';
 import Combination from './Combination/Combination';
+import AlarmsAndGoldbars from '../../../../../assets/graphics/Alarms_and_goldbars.svg?react';
 
 const Text = ({ stepContent, setOverrideConfig }) => {
   console.log(stepContent);
@@ -12,12 +13,22 @@ const Text = ({ stepContent, setOverrideConfig }) => {
           {stepContent.map((contentItem, index) => {
             return (
               <Fragment key={index}>
+                {contentItem.type === 'title' && (
+                  <div className='step-title'>{contentItem.content}</div>
+                )}
                 {contentItem.type === 'description' && (
                   <div
                     className='step-description'
                     centered={contentItem.align === 'center' ? '' : null}
                   >
                     {contentItem.content.map((descItem, descIndex) => {
+                      if (descItem === 'GRAPHIC_ALARMS_AND_GOLDBARS') {
+                        return (
+                          <div className='svg-wrapper'>
+                            <AlarmsAndGoldbars />
+                          </div>
+                        );
+                      }
                       return (
                         <p
                           key={descIndex}
