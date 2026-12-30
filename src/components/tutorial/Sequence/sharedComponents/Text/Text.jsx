@@ -5,7 +5,6 @@ import Combination from './Combination/Combination';
 import AlarmsAndGoldbars from '../../../../../assets/graphics/Alarms_and_goldbars.svg?react';
 
 const Text = ({ stepContent, setOverrideConfig }) => {
-  console.log(stepContent);
   return (
     <div className='step-content'>
       <ScrollBox color='golden'>
