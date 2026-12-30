@@ -17,7 +17,7 @@ const HandRankingSequence = ({mainProgress, mainProgressName, goToMainStep, star
         <>
             <GameBoard />
             <div>A játék alapja a Texas Hold'em póker</div>
-            <Stepper sequenceStep={sequenceStep} setSequenceStep={setSequenceStep} maxSteps={STEP_MAP.length} goToMainStep={goToMainStep} />
+            <Stepper isFirstMainStep={true} sequenceStep={sequenceStep} setSequenceStep={setSequenceStep} maxSteps={STEP_MAP.length} goToMainStep={goToMainStep} />
         </>
     );
 }

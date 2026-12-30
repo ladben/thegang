@@ -1,23 +1,32 @@
 import './Stepper.css';
 
-const Stepper = ({ sequenceStep, setSequenceStep, maxSteps, goToMainStep }) => {
+const Stepper = ({ sequenceStep, setSequenceStep, maxSteps, goToMainStep, isFirstMainStep = false, isLastMainStep = false }) => {
+    const isPrevDisabled = isFirstMainStep && sequenceStep === 0;
+    const isNextDisabled = isLastMainStep && sequenceStep === maxSteps - 1;
+
     const handlePrev = () => {
         if (sequenceStep > 0) {
             setSequenceStep((prev) => prev - 1);
+        } else {
+            goToMainStep((prev) => prev - 1);
         }
-    }
+    };
+
     const handleNext = () => {
-        if (sequenceStep < maxSteps) {
+        if (sequenceStep < maxSteps - 1) {
             setSequenceStep((prev) => prev + 1);
+        } else {
+            goToMainStep((prev) => prev + 1);
         }
-    }
+    };
+
     return (
         <div className="stepper">
-            <div onClick={() => {handlePrev()}}>ELŐZŐ</div>
-            <p>{sequenceStep}/{maxSteps}</p>
-            <div onClick={() => {handleNext()}}>KÖVETKEZŐ</div>
+            <button onClick={handlePrev} disabled={isPrevDisabled}>ELŐZŐ</button>
+            <p>{sequenceStep + 1}/{maxSteps}</p>
+            <button onClick={handleNext} disabled={isNextDisabled}>KÖVETKEZŐ</button>
         </div>
     );
-}
- 
+};
+
 export default Stepper;
