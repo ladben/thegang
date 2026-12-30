@@ -1,0 +1,25 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_237_1826)">
+<rect width="32" height="32" rx="16" fill="#D4AF37"/>
+<g clip-path="url(#clip1_237_1826)">
+<circle cx="15.997" cy="16.0001" r="15.296" stroke-width="1.408" stroke="#111111"/>
+<circle cx="15.9972" cy="16" r="8.896" stroke-width="1.408" stroke="#111111"/>
+<rect x="21.1636" y="1.68777" width="1.408" height="6.4" transform="rotate(22.5 21.1636 1.68777)" fill="#111111"/>
+<rect x="29.7705" y="9.5329" width="1.408" height="6.4" transform="rotate(67.5 29.7705 9.5329)" fill="#111111"/>
+<rect x="30.3091" y="21.1666" width="1.408" height="6.4" transform="rotate(112.5 30.3091 21.1666)" fill="#111111"/>
+<rect x="22.4634" y="29.7735" width="1.408" height="6.4" transform="rotate(157.5 22.4634 29.7735)" fill="#111111"/>
+<rect x="10.8306" y="30.3124" width="1.408" height="6.4" transform="rotate(-157.5 10.8306 30.3124)" fill="#111111"/>
+<rect x="2.22363" y="22.4673" width="1.408" height="6.4" transform="rotate(-112.5 2.22363 22.4673)" fill="#111111"/>
+<rect x="1.68555" y="10.8336" width="1.408" height="6.4" transform="rotate(-67.5 1.68555 10.8336)" fill="#111111"/>
+<rect x="9.53076" y="2.22662" width="1.408" height="6.4" transform="rotate(-22.5 9.53076 2.22662)" fill="#111111"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_237_1826">
+<rect width="32" height="32" rx="16" fill="white"/>
+</clipPath>
+<clipPath id="clip1_237_1826">
+<rect width="32" height="32" fill="white" transform="translate(7.33789 -4.90491) rotate(22.5)"/>
+</clipPath>
+</defs>
+</svg>

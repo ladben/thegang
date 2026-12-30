@@ -12,4 +12,5 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  background: radial-gradient(50% 50% at 50% 50%, #262626 0%, #111111 100%);
 }
