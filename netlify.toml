@@ -5,3 +5,8 @@
 [context.branch-deploy.environment]
   VITE_APP_TITLE = "[UAT] The Gang"
   VITE_APP_FAVICON = "/favicon-uat.svg"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
