@@ -2,14 +2,22 @@ import { useState } from "react";
 import GameBoard from "../sharedComponents/GameBoard/GameBoard";
 import Stepper from "../sharedComponents/Stepper/Stepper";
 
-const HandRankingSequence = () => {
-    const [sequenceStep, setSequenceStep] = useState(0);
+const STEP_MAP = [
+  'cleanBoard',
+  'dealHandCards',
+  'dealTableCards',
+  'checkFiveToHighestRank',
+  'handRankingsExplanation',
+];
+
+const HandRankingSequence = ({mainProgress, mainProgressName, goToMainStep, startAtEnd}) => {
+    const [sequenceStep, setSequenceStep] = useState(startAtEnd ? STEP_MAP.length - 1 : 0);
 
     return (
         <>
             <GameBoard />
             <div>A játék alapja a Texas Hold'em póker</div>
-            <Stepper sequenceStep={sequenceStep} setSequenceStep={setSequenceStep} maxSteps={5}/>
+            <Stepper sequenceStep={sequenceStep} setSequenceStep={setSequenceStep} maxSteps={STEP_MAP.length} goToMainStep={goToMainStep} />
         </>
     );
 }

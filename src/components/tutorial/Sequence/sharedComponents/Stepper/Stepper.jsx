@@ -1,6 +1,6 @@
 import './Stepper.css';
 
-const Stepper = ({sequenceStep, setSequenceStep, maxSteps}) => {
+const Stepper = ({ sequenceStep, setSequenceStep, maxSteps, goToMainStep }) => {
     const handlePrev = () => {
         if (sequenceStep > 0) {
             setSequenceStep((prev) => prev - 1);
