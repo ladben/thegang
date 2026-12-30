@@ -6,6 +6,7 @@ import {
   useCallback,
 } from 'react';
 import { translations } from '../assets/translations';
+import { tutorial } from '../assets/tutorial';
 
 const LanguageContext = createContext(null);
 
@@ -66,8 +67,23 @@ export function LanguageProvider({ children }) {
     [lang],
   );
 
+  // Tutorial config helper: returns the active language's config (or a nested path)
+  const getTutorial = useCallback(
+    (path) => {
+      const dict = tutorial[lang] || tutorial[DEFAULT_LANG];
+      if (!path) return dict;
+
+      return (
+        getNestedValue(dict, path) ??
+        getNestedValue(tutorial[DEFAULT_LANG], path) ??
+        null
+      );
+    },
+    [lang],
+  );
+
   return (
-    <LanguageContext.Provider value={{ lang, setLang, translate }}>
+    <LanguageContext.Provider value={{ lang, setLang, translate, getTutorial }}>
       {children}
     </LanguageContext.Provider>
   );

@@ -1,4 +1,6 @@
 import './Stepper.css';
+import ArrowLeft from '../../../../../assets/icons/arrow_left_circle.svg?react';
+import ArrowRight from '../../../../../assets/icons/arrow_right_circle.svg?react';
 
 const Stepper = ({
   sequenceStep,
@@ -31,16 +33,22 @@ const Stepper = ({
   };
 
   return (
-    <div className='stepper'>
-      <button onClick={handlePrev} disabled={isPrevDisabled}>
-        ELŐZŐ
-      </button>
-      <p>
-        {sequenceStep + 1}/{maxSteps}
-      </p>
-      <button onClick={handleNext} disabled={isNextDisabled}>
-        KÖVETKEZŐ
-      </button>
+    <div className='stepper-wrapper'>
+      <div className='stepper'>
+        <button onClick={handlePrev} disabled={isPrevDisabled}>
+          <div className='svg-wrapper'>
+            <ArrowLeft />
+          </div>
+        </button>
+        <p>
+          {sequenceStep + 1}/{maxSteps}
+        </p>
+        <button onClick={handleNext} disabled={isNextDisabled}>
+          <div className='svg-wrapper'>
+            <ArrowRight />
+          </div>
+        </button>
+      </div>
     </div>
   );
 };
