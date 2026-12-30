@@ -10,7 +10,7 @@ const STEP_MAP = [
   'handRankingsExplanation',
 ];
 
-const HandRankingSequence = ({mainProgress, mainProgressName, goToMainStep, startAtEnd}) => {
+const HandRankingSequence = ({ goToMainStep, startAtEnd }) => {
     const [sequenceStep, setSequenceStep] = useState(startAtEnd ? STEP_MAP.length - 1 : 0);
 
     return (

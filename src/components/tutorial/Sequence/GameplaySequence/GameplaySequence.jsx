@@ -11,7 +11,7 @@ const STEP_MAP = [
   'endOfGame',
 ];
 
-const GameplaySequence = ({mainProgress, mainProgressName, goToMainStep, startAtEnd}) => {
+const GameplaySequence = ({ goToMainStep, startAtEnd }) => {
     const [sequenceStep, setSequenceStep] = useState(startAtEnd ? STEP_MAP.length - 1 : 0);
 
     return (

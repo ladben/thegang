@@ -9,7 +9,7 @@ const STEP_MAP = [
   'tie',
 ];
 
-const OrderSequence = ({mainProgress, mainProgressName, goToMainStep, startAtEnd}) => {
+const OrderSequence = ({ goToMainStep, startAtEnd }) => {
     const [sequenceStep, setSequenceStep] = useState(startAtEnd ? STEP_MAP.length - 1 : 0);
 
     return (

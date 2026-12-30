@@ -35,7 +35,6 @@ const Tutorial = () => {
         >
             <div className='tutorial-content'>
                 <Sequence
-                    mainProgress={mainProgress}
                     mainProgressName={MAIN_PROGRESS_MAP[mainProgress]}
                     goToMainStep={goToMainStep}
                     startAtEnd={startAtEnd}
