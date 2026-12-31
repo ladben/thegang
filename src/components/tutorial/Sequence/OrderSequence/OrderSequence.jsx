@@ -29,8 +29,14 @@ const OrderSequence = ({ goToMainStep, startAtEnd }) => {
 
   return (
     <>
-      {sequenceStep !== 0 && <GameBoard config={boardConfig} />}
-      <Text stepContent={stepContent} setOverrideConfig={setOverrideConfig} />
+      {boardConfig && Object.keys(boardConfig).length > 0 && (
+        <GameBoard config={boardConfig} />
+      )}
+      <Text
+        stepContent={stepContent}
+        setOverrideConfig={setOverrideConfig}
+        scrollResetKey={sequenceStep}
+      />
       <Stepper
         sequenceStep={sequenceStep}
         setSequenceStep={setSequenceStep}

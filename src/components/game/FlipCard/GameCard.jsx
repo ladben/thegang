@@ -37,7 +37,7 @@ const GameCard = ({ gameCard }) => {
         <Underline title={gameCard.type} />
       </div>
       <div className='card-body-wrapper'>
-        <ScrollBox color={colors[gameCard.type]}>
+        <ScrollBox color={colors[gameCard.type]} updateOnChildrenChange>
           <div
             className='card-body'
             dangerouslySetInnerHTML={{ __html: selectedCard.description }}
