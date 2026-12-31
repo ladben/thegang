@@ -1,7 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import './ScrollBox.css';
 
-const ScrollBox = ({ children, color, resetKey }) => {
+const ScrollBox = ({
+  children,
+  color,
+  resetKey,
+  updateOnChildrenChange = false,
+}) => {
   const scrollRef = useRef(null);
   const [scrollState, setScrollState] = useState({
     canScrollUp: false,
@@ -32,12 +37,16 @@ const ScrollBox = ({ children, color, resetKey }) => {
     updateScrollMasks();
   }, [resetKey, updateScrollMasks]);
 
-  // Keep fade masks accurate on content/resize changes
+  // Keep fade masks accurate on content/resize changes (and optionally reset scroll)
   useEffect(() => {
+    if (updateOnChildrenChange && scrollRef.current) {
+      scrollRef.current.scrollTop = 0;
+    }
+
     updateScrollMasks();
     window.addEventListener('resize', updateScrollMasks);
     return () => window.removeEventListener('resize', updateScrollMasks);
-  }, [children, updateScrollMasks]);
+  }, [children, updateOnChildrenChange, updateScrollMasks]);
 
   const classes = [
     'scroll-container',
