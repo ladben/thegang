@@ -4,10 +4,10 @@ import ScrollBox from '../../../../ScrollBox/ScrollBox';
 import Combination from './Combination/Combination';
 import AlarmsAndGoldbars from '../../../../../assets/graphics/Alarms_and_goldbars.svg?react';
 
-const Text = ({ stepContent, setOverrideConfig }) => {
+const Text = ({ stepContent, setOverrideConfig, scrollResetKey }) => {
   return (
     <div className='step-content'>
-      <ScrollBox color='golden'>
+      <ScrollBox color='golden' resetKey={scrollResetKey}>
         <div className='scrollable-step-content'>
           {stepContent.map((contentItem, index) => {
             return (
