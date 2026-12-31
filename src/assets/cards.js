@@ -7,19 +7,19 @@ export const cards = {
           number: 1,
           title: 'Informant',
           description:
-            '<p>Decide which of you will <strong>secretly</strong> show <strong>exactly one of their pocket cards</strong> to <strong>one other player</strong>. Of course, this player may not tell the others which card they have seen.</p>',
+            '<p>Decide which of you will <strong>secretly</strong> show <strong>exactly one of their hole cards</strong> to <strong>one other player</strong>. Of course, this player may not tell the others which card they have seen.</p>',
         },
         {
           number: 2,
           title: 'Getaway Driver',
           description:
-            '<p>Decide which of you will share <strong>what hand ranking</strong> their current hand has (pocket cards plus current community cards) with the rest of the players. They cannot share further details.</p><p><em>Example: "I have a pair."</em> The player cannot share which pair they have!</p>',
+            '<p>Decide which of you will share <strong>what hand ranking</strong> their current hand has (hole cards plus current community cards) with the rest of the players. They cannot share further details.</p><p><em>Example: "I have a pair."</em> The player cannot share which pair they have!</p>',
         },
         {
           number: 3,
           title: 'Investor',
           description:
-            '<p>Once the <strong>pocket cards have been dealt in Round 1</strong>, each player says how many <strong>"face cards" (J, Q, K)</strong> they have.</p><p><em>Example: Arsène has K, J and says: "I have two face cards." Bonny has Q, 3 and says: "I have one face card." Trudy has A, 10 and says: "I have no face cards."</em></p>',
+            '<p>Once the <strong>hole cards have been dealt in Round 1</strong>, each player says how many <strong>"face cards" (J, Q, K)</strong> they have.</p><p><em>Example: Arsène has K, J and says: "I have two face cards." Bonny has Q, 3 and says: "I have one face card." Trudy has A, 10 and says: "I have no face cards."</em></p>',
         },
         {
           number: 4,
@@ -31,31 +31,31 @@ export const cards = {
           number: 5,
           title: 'Hacker',
           description:
-            '<p>Decide which of you will <strong>take one card from the deck</strong> and add it to their hand. Afterward, this player must place <strong>one of their pocket cards face down</strong> on the discard pile. This can be the card that they have just drawn from the deck.</p>',
+            '<p>Decide which of you will <strong>take one card from the deck</strong> and add it to their hand. Afterward, this player must place <strong>one of their hole cards face down</strong> on the discard pile. This can be the card that they have just drawn from the deck.</p>',
         },
         {
           number: 6,
           title: 'Coordinator',
           description:
-            '<p>Once the <strong>pocket cards have been dealt in Round 1,</strong> each of you chooses <strong>one of your pocket cards.</strong> Everyone then <strong>simultaneously</strong> passes their chosen card to the <strong>player on their left</strong> as a <strong>pocket card.</strong></p>',
+            '<p>Once the <strong>hole cards have been dealt in Round 1,</strong> each of you chooses <strong>one of your hole cards.</strong> Everyone then <strong>simultaneously</strong> passes their chosen card to the <strong>player on their left</strong> as a <strong>hole card.</strong></p>',
         },
         {
           number: 7,
           title: 'Jack',
           description:
-            '<p>Decide which of you will add a <strong>joker card</strong> to your hand. Afterward, this player must place <strong>one of their pocket cards face down</strong> on the discard pile.</p><p>The joker card counts as a <strong>J (Jack).</strong> However, it <strong>does not have a suit,</strong> so it cannot be used for a flush.</p><p>If you have a four of a kind with the other four Jacks, it counts as a Jack four of a kind with a Jack as a kicker card.</p>',
+            '<p>Decide which of you will add a <strong>joker card</strong> to your hand. Afterward, this player must place <strong>one of their hole cards face down</strong> on the discard pile.</p><p>The joker card counts as a <strong>J (Jack).</strong> However, it <strong>does not have a suit,</strong> so it cannot be used for a flush.</p><p>If you have a four of a kind with the other four Jacks, it counts as a Jack four of a kind with a Jack as a kicker card.</p>',
         },
         {
           number: 8,
           title: 'Math Whiz',
           description:
-            '<p>Once the <strong>pocket cards have been dealt in Round 1,</strong> everyone states the <strong>sum of the value of their pocket cards.</strong> 2 to 10 have the values 2-10. J, Q, and K have the value of 10. A has the value of 11.</p><p><em>Example: Arsène has 10, 7 in his hand and says: "I have 17 total." Bonny has Q, 3 and says: "I have 13 total." Trudy has A, 10 and says: "I have 21 total."</em></p>',
+            '<p>Once the <strong>hole cards have been dealt in Round 1,</strong> everyone states the <strong>sum of the value of their hole cards.</strong> 2 to 10 have the values 2-10. J, Q, and K have the value of 10. A has the value of 11.</p><p><em>Example: Arsène has 10, 7 in his hand and says: "I have 17 total." Bonny has Q, 3 and says: "I have 13 total." Trudy has A, 10 and says: "I have 21 total."</em></p>',
         },
         {
           number: 9,
           title: 'Con Artist',
           description:
-            "<p>Once the <strong>pocket cards have been dealt in Round 1</strong> and everyone has looked at their cards, place them <strong>face down in a pile</strong> in the center of the table, <strong>shuffle</strong> them, and <strong>then redistribute</strong> them.</p><p><em><strong>Important:</strong> You must only mix the cards that were previously dealt and redistribute them. If you paid attention to which cards you had before they were mixed up, you know two of the cards that are somewhere in your fellow players' hands.</em></p>",
+            "<p>Once the <strong>hole cards have been dealt in Round 1</strong> and everyone has looked at their cards, place them <strong>face down in a pile</strong> in the center of the table, <strong>shuffle</strong> them, and <strong>then redistribute</strong> them.</p><p><em><strong>Important:</strong> You must only mix the cards that were previously dealt and redistribute them. If you paid attention to which cards you had before they were mixed up, you know two of the cards that are somewhere in your fellow players' hands.</em></p>",
         },
         {
           number: 10,
@@ -72,7 +72,7 @@ export const cards = {
           number: 1,
           title: 'Quick Access',
           description:
-            '<p>Put aside the white chips for this heist. In the first round, distribute the pocket cards and go straight to Round 2.</p>',
+            '<p>Put aside the white chips for this heist. In the first round, distribute the hole cards and go straight to Round 2.</p>',
         },
         {
           number: 2,
@@ -84,13 +84,13 @@ export const cards = {
           number: 3,
           title: 'Motion Detector',
           description:
-            '<p>If <strong>at least one of the community cards</strong> in Round 2 is a <strong>J, Q, or K,</strong> the following occurs:</p><p>The player who has the <strong>white number 1 chip</strong> (from Round 1) must put their pocket cards face down in the discard pile and draw <strong>new pocket cards</strong> from the deck.</p>',
+            '<p>If <strong>at least one of the community cards</strong> in Round 2 is a <strong>J, Q, or K,</strong> the following occurs:</p><p>The player who has the <strong>white number 1 chip</strong> (from Round 1) must put their hole cards face down in the discard pile and draw <strong>new hole cards</strong> from the deck.</p>',
         },
         {
           number: 4,
           title: 'Retina Scan',
           description:
-            '<p>This challenge adds an <strong>extra condition</strong> for a successful heist.</p><p>Before the <strong>player with the highest-value red chip</strong> reveals their hand in the showdown, you must do the following: The <strong>other players</strong> must confer and <strong>agree together on a card value (from 2 to ace)</strong> that they believe the <strong>player with the highest-value red chip</strong> has <strong>at least one of in their pocket cards.</strong></p><p>The player with the highest-value red chip obviously cannot take part in this discussion or give hints.</p><p>If the players are incorrect, the heist is unsuccessful, even if the ranking of the red chips was correct.</p>',
+            '<p>This challenge adds an <strong>extra condition</strong> for a successful heist.</p><p>Before the <strong>player with the highest-value red chip</strong> reveals their hand in the showdown, you must do the following: The <strong>other players</strong> must confer and <strong>agree together on a card value (from 2 to ace)</strong> that they believe the <strong>player with the highest-value red chip</strong> has <strong>at least one of in their hole cards.</strong></p><p>The player with the highest-value red chip obviously cannot take part in this discussion or give hints.</p><p>If the players are incorrect, the heist is unsuccessful, even if the ranking of the red chips was correct.</p>',
         },
         {
           number: 5,
@@ -108,7 +108,7 @@ export const cards = {
           number: 7,
           title: 'Laser Tripwires',
           description:
-            '<p>If <strong>none of the community cards</strong> in Round 2 is a <strong>J, Q, or K,</strong> the following occurs: The player who has the <strong>highest-value white chip</strong> (from Round 1) must put their pocket cards face down in the discard pile and draw <strong>new pocket cards</strong> from the deck.</p>',
+            '<p>If <strong>none of the community cards</strong> in Round 2 is a <strong>J, Q, or K,</strong> the following occurs: The player who has the <strong>highest-value white chip</strong> (from Round 1) must put their hole cards face down in the discard pile and draw <strong>new hole cards</strong> from the deck.</p>',
         },
         {
           number: 8,
@@ -126,7 +126,7 @@ export const cards = {
           number: 10,
           title: 'Security Cameras',
           description:
-            '<p>Instead of two pocket cards, you are all dealt <strong>three!</strong></p><p>For the showdown, build the best five-card combination out of your <strong>three pocket cards and five community cards</strong> (instead of two pocket cards and five community cards).</p>',
+            '<p>Instead of two hole cards, you are all dealt <strong>three!</strong></p><p>For the showdown, build the best five-card combination out of your <strong>three hole cards and five community cards</strong> (instead of two hole cards and five community cards).</p>',
         },
       ],
     },
