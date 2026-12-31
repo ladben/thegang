@@ -22,7 +22,7 @@ const GameplaySequence = ({ goToMainStep, startAtEnd }) => {
 
   return (
     <>
-      <Text stepContent={stepContent} />
+      <Text stepContent={stepContent} scrollResetKey={sequenceStep} />
       <Stepper
         isLastMainStep={true}
         sequenceStep={sequenceStep}

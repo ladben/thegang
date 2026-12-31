@@ -30,8 +30,14 @@ const HandRankingSequence = ({ goToMainStep, startAtEnd }) => {
 
   return (
     <>
-      <GameBoard config={boardConfig} />
-      <Text stepContent={stepContent} setOverrideConfig={setOverrideConfig} />
+      {boardConfig && Object.keys(boardConfig).length > 0 && (
+        <GameBoard config={boardConfig} />
+      )}
+      <Text
+        stepContent={stepContent}
+        setOverrideConfig={setOverrideConfig}
+        scrollResetKey={sequenceStep}
+      />
       <Stepper
         isFirstMainStep={true}
         sequenceStep={sequenceStep}

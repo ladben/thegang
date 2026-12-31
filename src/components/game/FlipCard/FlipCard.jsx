@@ -6,15 +6,7 @@ import './FlipCard.css';
 
 const FlipCard = ({ isAnimating, isAnimated }) => {
   const { game } = useGame();
-  const cardStyle = {
-    width: '100%',
-    height: '100%',
-    background: 'white',
-    borderRadius: '24px',
-    display: 'flex',
-    justifyContent: 'center',
-    alignItems: 'center',
-  };
+
   const getSide = (side, sequence) => {
     // last odd index is side B
     const l = sequence.length;
