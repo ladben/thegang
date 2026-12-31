@@ -4,6 +4,7 @@ export const tutorial = {
       0: [
         {
           type: 'description',
+          align: 'center',
           content: ["The game is based on Texas Hold'em poker."],
         },
       ],
@@ -822,6 +823,7 @@ export const tutorial = {
       0: [
         {
           type: 'description',
+          align: 'center',
           content: ["A játék alapja a Texas Hold'em póker."],
         },
       ],
