@@ -43,7 +43,7 @@ export const cards = {
           number: 7,
           title: 'Jack',
           description:
-            '<p>Decide which of you will add a <strong>joker card</strong> to your pocket. Afterward, this player must place <strong>one of their pocket cards face down</strong> on the discard pile.</p><p>The joker card counts as a <strong>J (Jack).</strong> However, it <strong>does not have a suit,</strong> so it cannot be used for a flush.</p><p>If you have a four of a kind with the other four Jacks, it counts as a Jack four of a kind with a Jack as a kicker card.</p>',
+            '<p>Decide which of you will add a <strong>joker card</strong> to your hand. Afterward, this player must place <strong>one of their pocket cards face down</strong> on the discard pile.</p><p>The joker card counts as a <strong>J (Jack).</strong> However, it <strong>does not have a suit,</strong> so it cannot be used for a flush.</p><p>If you have a four of a kind with the other four Jacks, it counts as a Jack four of a kind with a Jack as a kicker card.</p>',
         },
         {
           number: 8,
@@ -61,7 +61,7 @@ export const cards = {
           number: 10,
           title: 'Muscle',
           description:
-            '<p>Decide which of you will place a <strong>joker card</strong> in front of you. During the showdown, this player beats any other player with a hand of the <strong>same ranking.</strong></p><p><em>Example: Arsène has the hand 2-2-J-8-7 in the showdown and the joker card. Bonny has 2-2-A-8-7. Trudy has 8-8-K7-3. Danny has 7-7-7-8-2.</em></p><p><em>Arsène, Bonny, and Trudy all have a pair. Arsène actually has the weakest pair. However, the joker card turns his pair into the strongest pair. Danny has a three of a kind, a different rank, and is therefore stronger than Arsène.</em></p><p><em>The correct order of the chips here would be Bonny (chip 1), Trudy (chip 2), Arsène (chip 3), Danny (chip 4).</em></p>',
+            '<p>Decide which of you will place a <strong>joker card</strong> in front of you. During the showdown, this player beats any other player with a hand of the <strong>same ranking.</strong></p><p><em>Example: Arsène has the hand 2-2-J-8-7 in the showdown and the joker card. Bonny has 2-2-A-8-7. Trudy has 8-8-K-7-3. Danny has 7-7-7-8-2.</em></p><p><em>Arsène, Bonny, and Trudy all have a pair. Arsène actually has the weakest pair. However, the joker card turns his pair into the strongest pair. Danny has a three of a kind, a different rank, and is therefore stronger than Arsène.</em></p><p><em>The correct order of the chips here would be Bonny (chip 1), Trudy (chip 2), Arsène (chip 3), Danny (chip 4).</em></p>',
         },
       ],
     },
@@ -175,7 +175,7 @@ export const cards = {
           number: 7,
           title: 'Jack',
           description:
-            '<p>Válasszatok egy játékost, aki a kezébe vesz egy <strong>joker kártyát. Ezután a játékosnak el kell dobnia az egyik kézkártyáját (anélkül, hogy felfedné azt).</p><p>A joker kártya J (bubi) értéknek számít. Azonban nem tartozik semmilyen színhez, azaz nem használható flösshöz.</strong></p><p>Ha a joker kártya és a másik 4 J kártya kombinációd van, akkor J-pókernek számít J-kísérő kártyával.</p>',
+            '<p>Válasszatok egy játékost, aki a kezébe vesz egy <strong>joker kártyát. Ezután a játékosnak el kell dobnia az egyik kézkártyáját (anélkül, hogy felfedné azt).</strong></p><p><strong>A joker kártya J (bubi) értéknek számít. Azonban nem tartozik semmilyen színhez, azaz nem használható flösshöz.</strong></p><p>Ha a joker kártya és a másik 4 J kártya kombinációd van, akkor J-pókernek számít J-kísérő kártyával.</p>',
         },
         {
           number: 8,
@@ -193,7 +193,7 @@ export const cards = {
           number: 10,
           title: 'Izomagy',
           description:
-            '<p>Válasszatok egy játékost, aki maga elé tesz egy <strong>joker kártyát.</strong> A kiértékeléskor ennek a játékosnak a <strong>kombinációja legyőzi</strong> az összes többi játékos <strong>azonos rangú kártyakombinációját.</strong></p><p><em>Példa: A kiértékeléskor a kombinációk a játékosoknál: Arsène: 2-2-J-8-7 és nála van a joker kártya. Bonnie: 2-2-A-8-7; Clyde: 8-8-K-7-3; Danny: 7-7-7-8-2”.</p><p>Arsène, Bonnie és Clyde mindhárman „pár” kombinációval rendelkeznek. Arsène rendelkezik a leggyengébb párkombinációval. De a joker kártya a párját a legerősebb párrá teszi. Dannynek van egy drillje - egy másik erősségű kombináció - és ezért még Arsène-nél is erősebb.</em></p><p><em>A zsetonok helyes sorrendje ez lenne: Bonnie - 1-es zseton, Clyde - 2-es zseton, Arsène - 3-as zseton, Danny - 4-es zseton.</em></p>',
+            '<p>Válasszatok egy játékost, aki maga elé tesz egy <strong>joker kártyát.</strong> A kiértékeléskor ennek a játékosnak a <strong>kombinációja legyőzi</strong> az összes többi játékos <strong>azonos rangú kártyakombinációját.</strong></p><p><em>Példa: A kiértékeléskor a kombinációk a játékosoknál: Arsène: 2-2-J-8-7 és nála van a joker kártya. Bonnie: 2-2-A-8-7; Clyde: 8-8-K-7-3; Danny: 7-7-7-8-2.</em></p><p><em>Arsène, Bonnie és Clyde mindhárman „pár” kombinációval rendelkeznek. Arsène rendelkezik a leggyengébb párkombinációval. De a joker kártya a párját a legerősebb párrá teszi. Dannynek van egy drillje - egy másik erősségű kombináció - és ezért még Arsène-nél is erősebb.</em></p><p><em>A zsetonok helyes sorrendje ez lenne: Bonnie - 1-es zseton, Clyde - 2-es zseton, Arsène - 3-as zseton, Danny - 4-es zseton.</em></p>',
         },
       ],
     },
@@ -222,7 +222,7 @@ export const cards = {
           number: 4,
           title: 'Retinaszkenner',
           description:
-            '<p>Ez a kihívás újabb feltételt szab a rablás sikeréhez.<strong></p><p>A kiértékelés során: mielőtt</strong> felfedné a lapjait az, akinél a <strong>legmagasabb piros zseton van, a többiek konzultálnak és megállapodnak</strong> egy olyan <strong>kártyaértékben (2-től A-ig),</strong> amelyről úgy vélik, hogy a legmagasabb piros zsetonnal rendelkező játékos <strong>kezében legalább egy van.</strong></p><p>Természetesen a legmagasabb piros zsetonnal rendelkező játékos nem vehet részt a beszélgetésben, és nem adhat tippeket sem.</p><p>Ha a többiek tévednek, akkor a rablás elbukottnak minősül - még akkor is, ha a piros zsetonok sorrendje helyes volt.</p>',
+            '<p>Ez a kihívás újabb feltételt szab a rablás sikeréhez.</p><p><strong>A kiértékelés során: mielőtt</strong> felfedné a lapjait az, akinél a <strong>legmagasabb piros zseton van, a többiek konzultálnak és megállapodnak</strong> egy olyan <strong>kártyaértékben (2-től A-ig),</strong> amelyről úgy vélik, hogy a legmagasabb piros zsetonnal rendelkező játékos <strong>kezében legalább egy van.</strong></p><p>Természetesen a legmagasabb piros zsetonnal rendelkező játékos nem vehet részt a beszélgetésben, és nem adhat tippeket sem.</p><p>Ha a többiek tévednek, akkor a rablás elbukottnak minősül - még akkor is, ha a piros zsetonok sorrendje helyes volt.</p>',
         },
         {
           number: 5,
@@ -252,7 +252,7 @@ export const cards = {
           number: 9,
           title: 'Ujjlenyomat-olvasó',
           description:
-            '<p>Ez a kihívás újabb feltételt szab a rablás sikeréhez.<strong></p><p>A kiértékelés során: mielőtt felfedné a lapjait az, akinél a legmagasabb piros zseton van, a többiek konzultálnak, és megállapodnak egy olyan kártyakombinációban (rangban) (a „Magas laptól” a „Royal flössig”),</strong> amelyről úgy vélik, hogy a legmagasabb piros zsetonnal rendelkező játékos <strong>kombinációja.</strong></p><p>Természetesen a legmagasabb piros zsetonnal rendelkező játékos nem vehet részt a beszélgetésben, és nem adhat tippeket sem.</p><p>Ha a többiek tévednek, akkor a rablás elbukottnak minősül - még akkor is, ha a piros zsetonok sorrendje helyes volt.</p>',
+            '<p>Ez a kihívás újabb feltételt szab a rablás sikeréhez.</p><p><strong>A kiértékelés során: mielőtt felfedné a lapjait az, akinél a legmagasabb piros zseton van, a többiek konzultálnak, és megállapodnak egy olyan kártyakombinációban (rangban) (a „Magas laptól” a „Royal flössig”),</strong> amelyről úgy vélik, hogy a legmagasabb piros zsetonnal rendelkező játékos <strong>kombinációja.</strong></p><p>Természetesen a legmagasabb piros zsetonnal rendelkező játékos nem vehet részt a beszélgetésben, és nem adhat tippeket sem.</p><p>Ha a többiek tévednek, akkor a rablás elbukottnak minősül - még akkor is, ha a piros zsetonok sorrendje helyes volt.</p>',
         },
         {
           number: 10,
